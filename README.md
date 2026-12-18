@@ -8,6 +8,15 @@ Turn any picture into text art (ASCII art). Works offline on Windows; no AI mode
 - **Colour** is optional (HTML, ANSI, picture, and "Copy with colours" for Word/email).
 - Convert a **whole folder** at once, or use the **command line**.
 
+<img width="1920" height="1050" alt="CC3" src="https://github.com/user-attachments/assets/4ec17080-bf95-4206-9afd-66d5bfa44b7f" />
+
+<img width="264" height="121" alt="cc4" src="https://github.com/user-attachments/assets/cc110a4f-0882-4378-9748-ff14452cecb2" />
+
+<img width="260" height="131" alt="cc5" src="https://github.com/user-attachments/assets/747d8cb0-bbef-4e40-97a8-e019e8176554" />
+
+<img width="264" height="66" alt="cc6" src="https://github.com/user-attachments/assets/f37cb5fc-6e8a-434c-a80f-817ddf937632" />
+
+
 ## Start it (Windows)
 
 1. Unzip the folder anywhere.
